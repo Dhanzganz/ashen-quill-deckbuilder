@@ -1,0 +1,26 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1f1a2e;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+main {
+  line-height: 0;
+}
+
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: 100vh;
+  display: block;
+  cursor: pointer;
+  background: #f2e8d5;
+}
